@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Just for you bava</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div id="heartField" class="heart-field"></div>
+      <div id="sparkleField" class="sparkle-field"></div>
+      <div id="complimentField" class="compliment-field"></div>
+    </div>
+
+    <button id="musicToggle" class="music-toggle" type="button" aria-label="Toggle romantic music">
+      <span>♪</span>
+    </button>
+
+    <button id="secretHeart" class="secret-heart" type="button" aria-label="Secret heart">♥</button>
+
+    <main>
+      <section id="landing" class="page landing-page" data-parallax>
+        <div class="wallpaper wallpaper-landing"></div>
+        <div class="page-glow"></div>
+
+        <article class="proposal-card glass">
+          <div class="heart-orbit" aria-hidden="true">
+            <span>♥</span>
+          </div>
+          <p class="eyebrow">Hey vichu bava oka question</p>
+          <h1>Wanna see the most handsome man ever? </h1>
+          <p class="subtext">Proceed with caution. You may fall in love even more.</p>
+          <div class="button-row">
+            <button id="yesButton" class="choice-button yes-button" type="button">YES 💖</button>
+            <button id="noButton" class="choice-button no-button" type="button">NO 🙈</button>
+          </div>
+          <p id="noMessage" class="no-message" aria-live="polite"></p>
+        </article>
+      </section>
+
+    </main>
+
+    <div id="letterPopup" class="letter-popup" aria-hidden="true" role="dialog" aria-label="Secret love letter">
+      <article class="letter-card glass">
+        <button id="closeLetter" class="letter-close" type="button" aria-label="Close love letter">×</button>
+        <p class="eyebrow">Secret note unlocked</p>
+        <h3>For my favorite person</h3>
+        <p>
+          If smiles could be saved, yours would be my whole gallery. You are my calm,
+          my chaos, my favorite notification, and the reason ordinary days feel cinematic.
+        </p>
+      </article>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Most Handsome Human Ever</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="gallery-view">
+    <div class="ambient" aria-hidden="true">
+      <div id="heartField" class="heart-field"></div>
+      <div id="sparkleField" class="sparkle-field"></div>
+    </div>
+
+    <button id="musicToggle" class="music-toggle" type="button" aria-label="Toggle romantic music">
+      <span>♪</span>
+    </button>
+
+    <button id="secretHeart" class="secret-heart" type="button" aria-label="Secret heart">♥</button>
+
+    <main>
+      <section id="galleryPage" class="page gallery-page page-enter" data-parallax>
+        <div class="wallpaper wallpaper-gallery"></div>
+        <div class="animated-gradient"></div>
+
+        <header class="gallery-header">
+          <p class="eyebrow">The official reveal</p>
+          <h2>Presenting the Most Handsome Human Ever ❤️</h2>
+        </header>
+
+        <section class="love-counter glass" aria-label="Love counter">
+          <p class="counter-heading">I have loved this amazing man for</p>
+          <p class="counter-since">Since May 12, 2020</p>
+          <div class="counter-grid">
+            <span><strong id="years">0</strong><small data-label-for="years">Years</small></span>
+            <span><strong id="months">0</strong><small data-label-for="months">Months</small></span>
+            <span><strong id="days">0</strong><small data-label-for="days">Days</small></span>
+            <span><strong id="hours">00</strong><small data-label-for="hours">Hours</small></span>
+            <span><strong id="minutes">00</strong><small data-label-for="minutes">Minutes</small></span>
+            <span><strong id="seconds">00</strong><small data-label-for="seconds">Seconds</small></span>
+          </div>
+        </section>
+
+        <section class="gallery-shell" aria-label="Handsome gallery">
+          <div id="galleryTrack" class="gallery-track"></div>
+        </section>
+
+        <section class="surprise-panel">
+          <button id="surpriseButton" class="surprise-button" type="button">Click Here ❤️</button>
+        </section>
+      </section>
+    </main>
+
+    <div id="photoModal" class="modal" aria-hidden="true" role="dialog" aria-label="Photo preview">
+      <button id="closeModal" class="modal-close" type="button" aria-label="Close preview">×</button>
+      <button id="prevPhoto" class="modal-nav modal-prev" type="button" aria-label="Previous photo">‹</button>
+      <figure class="modal-content glass">
+        <img id="modalImage" src="" alt="Handsome gallery preview" />
+        <figcaption id="modalQuote"></figcaption>
+      </figure>
+      <button id="nextPhoto" class="modal-nav modal-next" type="button" aria-label="Next photo">›</button>
+    </div>
+
+    <div id="letterPopup" class="letter-popup" aria-hidden="true" role="dialog" aria-label="Secret love letter">
+      <article class="letter-card glass">
+        <button id="closeLetter" class="letter-close" type="button" aria-label="Close love letter">×</button>
+        <p class="eyebrow">Secret note unlocked</p>
+        <h3>For my favorite person</h3>
+        <p>
+          If smiles could be saved, yours would be my whole gallery. You are my calm,
+          my chaos, my favorite notification, and the reason ordinary days feel cinematic.
+        </p>
+      </article>
+    </div>
+
+    <div id="surpriseOverlay" class="surprise-overlay" aria-hidden="true">
+      <p>Out of billions of people,<br />my favorite one is always you. ❤️</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
